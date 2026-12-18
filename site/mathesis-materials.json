@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24413782",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24413781-a-short-proof-of-bala-s-all-column-conjecture-using-wildon-s-binomial/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24413781-a-short-proof-of-bala-s-all-column-conjecture-using-wildon-s-binomial/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24413781-a-short-proof-of-bala-s-all-column-conjecture-using-wildon-s-binomial",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24413781-a-short-proof-of-bala-s-all-column-conjecture-using-wildon-s-binomial/",
